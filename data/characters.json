@@ -1,0 +1,133 @@
+{
+  "crew": [
+    {
+      "id": "kai",
+      "name": "Prince Malikai (Kai)",
+      "role": "The prince of Amuray",
+      "bio": "The Prince of Amuray, a land where the rich thrive and the poor suffer. He hopes to overthrow his corrupt father in order to change the state of his kingdom.",
+      "image": "assets/characters/kai-full-body.png",
+      "voiceActor": "Carson Croft",
+      "descriptionSource": "assets/characters/descriptions/kai.png",
+      "voiceActorUrl": "https://carsoncroft.com/"
+    },
+    {
+      "id": "theo",
+      "name": "Matthew (Theo)",
+      "role": "The royal guard",
+      "bio": "A new royal guard who has dedicated his entire life to achieving this job role, following in his father’s footsteps. However, certain aspects of the job frighten him, as they go against Christ’s teachings. He is a dedicated follower of Christ, and does his best to live by His word every day.",
+      "image": "assets/characters/theo-full-body.png",
+      "voiceActor": "Dannyel Hernandez",
+      "descriptionSource": "assets/characters/descriptions/theo.png",
+      "voiceActorUrl": "https://dannyelhernandezva.carrd.co/"
+    },
+    {
+      "id": "elias",
+      "name": "Elias",
+      "role": "The resourceful thief",
+      "bio": "A thief within the kingdom, notorious for his skillful getaways. He resorted to this lifestyle due to the state of the kingdom, thieving in order to provide for his family.",
+      "image": "assets/characters/elias-full-body.png",
+      "voiceActor": "James Brooks",
+      "descriptionSource": "assets/characters/descriptions/elias.png"
+    },
+    {
+      "id": "zion",
+      "name": "Zion",
+      "role": "A captain’s son",
+      "bio": "A pirate of one of the last existing crews within the region. He is the son of a well-known captain and hopes to follow in his footsteps.",
+      "image": "assets/characters/zion-full-body.png",
+      "voiceActor": "Noir Thornton",
+      "descriptionSource": "assets/characters/descriptions/zion.png",
+      "voiceActorUrl": "https://noirthornton.com/"
+    },
+    {
+      "id": "liam",
+      "name": "Liam",
+      "role": "The dockworker",
+      "bio": "A dockworker for the kingdom, responsible for keeping the ships spick and span and ready to sail. He grew up working for the kingdom and is very passionate about his craft.",
+      "image": "assets/characters/liam-full-body.png",
+      "voiceActor": "Garrett Cardon",
+      "descriptionSource": "assets/characters/descriptions/liam.png",
+      "voiceActorUrl": "https://gcardonvo.com/"
+    },
+    {
+      "id": "mako",
+      "name": "Mako",
+      "role": "The rumored sea creature",
+      "bio": "The rumored sea creature lurking in the waters surrounding the kingdom. He has features and abilities like those of a shark, trying to stay hidden from frightened civilians so as not to get hunted down.",
+      "image": "assets/characters/mako-full-body.png",
+      "voiceActor": "Rain Santillano",
+      "descriptionSource": "assets/characters/descriptions/mako.png"
+    },
+    {
+      "id": "xavi",
+      "name": "Xavi",
+      "role": "The musician",
+      "bio": "A friendly commoner who utilizes his music to get through the hardships of life, hoping to spread joy to others with his songs.",
+      "image": "assets/characters/xavi-full-body.png",
+      "voiceActor": "Miguel Marrero",
+      "descriptionSource": "assets/characters/descriptions/xavi.png"
+    }
+  ],
+  "supporting": [
+    {
+      "id": "natalie",
+      "name": "Natalie",
+      "image": "assets/characters/natalie-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "everlie",
+      "name": "Everlie",
+      "image": "assets/characters/everlie-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "lorelai",
+      "name": "Lorelai",
+      "image": "assets/characters/lorelai-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "maeva",
+      "name": "Maeva",
+      "image": "assets/characters/maeva-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "mariela",
+      "name": "Mariela",
+      "image": "assets/characters/mariela-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "june",
+      "name": "June",
+      "image": "assets/characters/june-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "gabriella",
+      "name": "Gabriella",
+      "image": "assets/characters/gabriella-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "amayra",
+      "name": "Amayra",
+      "image": "assets/characters/amayra-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "amelie",
+      "name": "Amelie",
+      "image": "assets/characters/amelie-full-body.png",
+      "voiceActor": null
+    },
+    {
+      "id": "rosalie",
+      "name": "Rosalie",
+      "image": "assets/characters/rosalie-full-body.png",
+      "voiceActor": null
+    }
+  ]
+}
