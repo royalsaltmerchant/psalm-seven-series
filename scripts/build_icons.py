@@ -4,6 +4,10 @@ from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 source = Image.open(ROOT / "assets/icons/new-icon.png").convert("RGBA")
+# Frame the face instead of shrinking the surrounding arms and sky.
+width, height = source.size
+source = source.crop((round(width * .20), round(height * .17),
+                      round(width * .68), round(height * .76)))
 icon = ImageOps.fit(source, (512, 512), method=Image.Resampling.LANCZOS)
 icon.save(ROOT / "favicon.ico", sizes=[(s, s) for s in (16, 32, 48, 64, 128, 256)])
 folder = ROOT / "assets/icons"

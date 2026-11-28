@@ -60,9 +60,9 @@ def render_head(page):
   <meta name="twitter:description" content="{esc(description)}">
   <meta name="twitter:image" content="{image}">
   <meta name="twitter:image:alt" content="The seven pirates of Psalm Seven aboard their ship under blue skies">
-  <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png?v=2">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png?v=2">
+  <link rel="icon" href="favicon.ico?v=3" sizes="16x16 32x32 48x48 64x64 128x128 256x256">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png?v=3">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png?v=3">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,4 +78,5 @@ if __name__ == "__main__":
     path = ROOT / "index.html"
     current = path.read_text(encoding="utf-8")
     path.write_text(render_head("home") + current[current.index("<body>"):], encoding="utf-8")
+
 
